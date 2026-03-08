@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0ea5e9;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#06b6d4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0284c7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#38bdf8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0ea5e9;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Outer D shape -->
+  <path d="M55 30 L55 170 L100 170 C145 170 175 140 175 100 C175 60 145 30 100 30 Z M75 50 L100 50 C132 50 155 72 155 100 C155 128 132 150 100 150 L75 150 Z" fill="url(#grad1)"/>
+  <!-- Inner delta/river flowing lines -->
+  <path d="M85 70 C95 80, 110 75, 120 85 C130 95, 125 110, 130 120 C135 130, 140 132, 140 140" stroke="url(#grad2)" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M85 85 C92 92, 100 88, 108 95 C116 102, 112 112, 118 122" stroke="url(#grad2)" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <!-- Small dot accents -->
+  <circle cx="85" cy="68" r="4" fill="#38bdf8" opacity="0.9"/>
+  <circle cx="130" cy="142" r="3" fill="#38bdf8" opacity="0.7"/>
+</svg>
